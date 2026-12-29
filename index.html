@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal Service Abogados y Asesores | Extranjería y Nacionalidad en Bilbao</title>
+  <meta name="description" content="Despacho jurídico especializado en extranjería, arraigo laboral, familiar, social y nacionalidad española en Bilbao (Abando). Atención rigurosa en español, inglés, árabe y francés.">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none'%3E%3Crect width='44' height='44' rx='8' fill='%230F172A'/%3E%3Cpath d='M22 9V34M16 34H28M11 15H33M11 15L7.5 24H14.5L11 15ZM33 15L29.5 24H36.5L33 15Z' stroke='%23C5A059' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Legal Service Abogados y Asesores | Bilbao">
+  <meta property="og:description" content="Asesoría legal especializada en extranjería y nacionalidad en Bilbao, Bizkaia. Rigor, confidencialidad y atención multilingüe.">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Google Fonts: Playfair Display, Inter & Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#inicio" class="skip-link" data-i18n="skip_link">Saltar al contenido principal</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Corporate SVG Logo -->
+      <a href="#inicio" class="brand" aria-label="Legal Service Abogados y Asesores">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="42" height="42" rx="4" stroke="#C5A059" stroke-width="1.25" stroke-opacity="0.45"/>
+          <path d="M22 8V34" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+          <path d="M16 34H28" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+          <path d="M19 31.5H25" stroke="#C5A059" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.8"/>
+          <path d="M11 14H33" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+          <circle cx="22" cy="14" r="2" fill="#C5A059"/>
+          <circle cx="22" cy="8.5" r="1.5" fill="#C5A059"/>
+          <!-- Left Pan -->
+          <path d="M11 14L7.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M11 14L14.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M6.8 23.5C7.6 26.2 14.4 26.2 15.2 23.5H6.8Z" fill="#C5A059" fill-opacity="0.18" stroke="#C5A059" stroke-width="1.25" stroke-linejoin="round"/>
+          <!-- Right Pan -->
+          <path d="M33 14L29.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M33 14L36.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M28.8 23.5C29.6 26.2 36.4 26.2 37.2 23.5H28.8Z" fill="#C5A059" fill-opacity="0.18" stroke="#C5A059" stroke-width="1.25" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text" dir="ltr">
+          <span class="brand-title">LEGAL SERVICE</span>
+          <span class="brand-subtitle">Abogados y Asesores</span>
+        </span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal" data-i18n-aria="nav_aria">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="#especialidades" class="nav-link" data-i18n="nav_specialties">Especialidades</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-i18n="nav_contact">Ubicación y Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Right Controls: Language Switcher & Mobile Menu Button -->
+      <div class="header-actions">
+        <div class="lang-switcher" id="lang-switcher">
+          <button
+            type="button"
+            class="lang-trigger"
+            id="lang-trigger"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="lang-menu"
+            data-i18n-aria="lang_selector_aria"
+          >
+            <svg class="lang-globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span class="lang-current" id="lang-current">ES</span>
+            <svg class="lang-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+
+          <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Idioma" hidden>
+            <li role="option" aria-selected="true" data-lang="es">
+              <button type="button" class="lang-option is-active" data-lang-btn="es">
+                <span class="lang-option-code">ES</span>
+                <span class="lang-option-name">Español</span>
+              </button>
+            </li>
+            <li role="option" aria-selected="false" data-lang="en">
+              <button type="button" class="lang-option" data-lang-btn="en">
+                <span class="lang-option-code">EN</span>
+                <span class="lang-option-name">English</span>
+              </button>
+            </li>
+            <li role="option" aria-selected="false" data-lang="ar">
+              <button type="button" class="lang-option" data-lang-btn="ar">
+                <span class="lang-option-code">AR</span>
+                <span class="lang-option-name" lang="ar" dir="rtl">العربية</span>
+              </button>
+            </li>
+            <li role="option" aria-selected="false" data-lang="fr">
+              <button type="button" class="lang-option" data-lang-btn="fr">
+                <span class="lang-option-code">FR</span>
+                <span class="lang-option-name">Français</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Abrir menú"
+          data-i18n-aria="menu_toggle_aria"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-bilbao.jpg"
+          alt=""
+          class="hero-bg-img"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span data-i18n="hero_eyebrow">Abando · Bilbao, Bizkaia</span>
+          </p>
+
+          <h1 class="hero-title" data-i18n="hero_title">
+            Asesoría legal especializada en extranjería y nacionalidad en Bilbao
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Rigor jurídico, trato cercano y defensa personalizada en procedimientos de arraigo, residencia y nacionalidad española. Le acompañamos en cada etapa con claridad y máxima confidencialidad.
+          </p>
+
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-open-whatsapp
+              id="hero-whatsapp-cta"
+            >
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.46-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.91 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span data-i18n="hero_cta_primary">Consultar por WhatsApp</span>
+            </button>
+
+            <a href="#especialidades" class="btn btn-outline-light">
+              <span data-i18n="hero_cta_secondary">Ver especialidades</span>
+              <svg class="btn-icon icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-label" data-i18n="trust_location_label">Ubicación</span>
+            <span class="trust-value" data-i18n="trust_location_value">Autonomía Kalea, 40 · Bilbao</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-label" data-i18n="trust_languages_label">Atención Multilingüe</span>
+            <span class="trust-value" data-i18n="trust_languages_value">Español · English · العربية · Français</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-label" data-i18n="trust_direct_label">Contacto Directo</span>
+            <a href="tel:+34653149817" class="trust-value trust-link" dir="ltr">+34 653 149 817</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialties Section (4-card grid) -->
+    <section class="section section-muted" id="especialidades">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" data-i18n="spec_eyebrow">Áreas de práctica</p>
+          <h2 class="section-title" data-i18n="spec_title">Especialidades en Extranjería</h2>
+          <p class="section-lead" data-i18n="spec_subtitle">
+            Estudiamos cada expediente de forma individual conforme a la normativa española de extranjería vigente, priorizando la viabilidad real y la seguridad jurídica.
+          </p>
+        </header>
+
+        <div class="cards-grid">
+          <!-- Card 1: Arraigo Laboral -->
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                <line x1="12" y1="12" x2="12" y2="16"/>
+                <line x1="10" y1="14" x2="14" y2="14"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card1_title">Arraigo Laboral</h3>
+            <p class="card-text" data-i18n="card1_desc">
+              Estudio de viabilidad y acreditación de relaciones laborales previas.
+            </p>
+            <button
+              type="button"
+              class="card-action"
+              data-open-whatsapp
+              data-procedure="arraigo_laboral"
+            >
+              <span data-i18n="card_cta">Consultar este trámite</span>
+              <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 2: Arraigo Familiar -->
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card2_title">Arraigo Familiar</h3>
+            <p class="card-text" data-i18n="card2_desc">
+              Residencia rápida para progenitores de menores españoles o familiares de ciudadanos españoles/comunitarios.
+            </p>
+            <button
+              type="button"
+              class="card-action"
+              data-open-whatsapp
+              data-procedure="arraigo_familiar"
+            >
+              <span data-i18n="card_cta">Consultar este trámite</span>
+              <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 3: Arraigo Social y Formación -->
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card3_title">Arraigo Social y Formación</h3>
+            <p class="card-text" data-i18n="card3_desc">
+              Gestión integral de contratos, informes de inserción social y residencia por estudios.
+            </p>
+            <button
+              type="button"
+              class="card-action"
+              data-open-whatsapp
+              data-procedure="arraigo_social"
+            >
+              <span data-i18n="card_cta">Consultar este trámite</span>
+              <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 4: Extranjería y Nacionalidad -->
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card4_title">Extranjería y Nacionalidad</h3>
+            <p class="card-text" data-i18n="card4_desc">
+              Nacionalidad española por residencia, renovación de NIE/TIE, reagrupación familiar y recursos.
+            </p>
+            <button
+              type="button"
+              class="card-action"
+              data-open-whatsapp
+              data-procedure="nacionalidad"
+            >
+              <span data-i18n="card_cta">Consultar este trámite</span>
+              <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Firm Methodology Strip -->
+    <section class="section section-light" aria-labelledby="approach-heading">
+      <div class="container">
+        <header class="section-header section-header-compact">
+          <p class="section-eyebrow" data-i18n="approach_eyebrow">Nuestro método</p>
+          <h2 class="section-title" id="approach-heading" data-i18n="approach_title">Rigor técnico y acompañamiento real</h2>
+        </header>
+
+        <div class="pillars-grid">
+          <div class="pillar-item">
+            <span class="pillar-number" dir="ltr">01</span>
+            <h3 class="pillar-title" data-i18n="pillar1_title">Análisis de viabilidad</h3>
+            <p class="pillar-text" data-i18n="pillar1_desc">
+              Evaluamos su situación administrativa y la documentación disponible antes de iniciar cualquier presentación ante la Oficina de Extranjería.
+            </p>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-number" dir="ltr">02</span>
+            <h3 class="pillar-title" data-i18n="pillar2_title">Preparación integral</h3>
+            <p class="pillar-text" data-i18n="pillar2_desc">
+              Revisamos contratos, certificados, legalizaciones y formularios para minimizar requerimientos y evitar retrasos innecesarios.
+            </p>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-number" dir="ltr">03</span>
+            <h3 class="pillar-title" data-i18n="pillar3_title">Seguimiento continuo</h3>
+            <p class="pillar-text" data-i18n="pillar3_desc">
+              Mantenemos comunicación directa y transparente hasta la resolución definitiva, la toma de huellas o la interposición de recursos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="section section-muted" id="ubicacion">
+      <div id="contacto" class="anchor-offset" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" data-i18n="contact_eyebrow">Despacho en Bilbao</p>
+          <h2 class="section-title" data-i18n="contact_title">Ubicación y Contacto</h2>
+          <p class="section-lead" data-i18n="contact_subtitle">
+            Le atendemos presencialmente en el centro de Abando o de forma ágil por teléfono y WhatsApp.
+          </p>
+        </header>
+
+        <div class="contact-layout">
+          <!-- Contact Information Panel -->
+          <div class="contact-panel">
+            <ul class="contact-details">
+              <li class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div class="contact-row-body">
+                  <span class="contact-label" data-i18n="label_address">Dirección</span>
+                  <p class="contact-value">Autonomía Kalea, 40, Abando, 48010 Bilbao, Bizkaia</p>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="contact-row-body">
+                  <span class="contact-label" data-i18n="label_phone">Teléfono / WhatsApp</span>
+                  <p class="contact-value">
+                    <a href="tel:+34653149817" class="contact-link" dir="ltr">+34 653 149 817</a>
+                  </p>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div class="contact-row-body">
+                  <span class="contact-label" data-i18n="label_email">Correo electrónico</span>
+                  <p class="contact-value">
+                    <a href="mailto:legallexabogados@gmail.com" class="contact-link" dir="ltr">legallexabogados@gmail.com</a>
+                  </p>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div class="contact-row-body">
+                  <span class="contact-label" data-i18n="label_hours">Horario de atención</span>
+                  <p class="contact-value" data-i18n="value_hours">
+                    Lunes a Viernes de 09:30 a 14:00 y de 16:30 a 19:30
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-actions">
+              <button
+                type="button"
+                class="btn btn-primary btn-full"
+                data-open-whatsapp
+              >
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.46-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.91 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+                <span data-i18n="contact_cta_whatsapp">Enviar consulta por WhatsApp</span>
+              </button>
+
+              <a href="tel:+34653149817" class="btn btn-outline-dark btn-full">
+                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span data-i18n="contact_cta_call">Llamar al despacho</span>
+              </a>
+            </div>
+
+            <p class="contact-note" data-i18n="contact_note">
+              Cita previa recomendada para garantizar una valoración dedicada y confidencial de su documentación.
+            </p>
+          </div>
+
+          <!-- Interactive Map -->
+          <div class="map-frame">
+            <iframe
+              id="office-map"
+              title="Mapa de ubicación: Autonomía Kalea, 40, Abando, 48010 Bilbao, Bizkaia"
+              data-i18n-title="map_title"
+              src="https://maps.google.com/maps?q=Autonom%C3%ADa+Kalea+40,+48010+Bilbao,+Bizkaia,+Espa%C3%B1a&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Autonom%C3%ADa+Kalea+40,+48010+Bilbao,+Bizkaia"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-external-link"
+            >
+              <span data-i18n="map_open_external">Abrir en Google Maps</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand brand-footer" aria-label="Legal Service Abogados y Asesores">
+            <svg class="brand-mark" viewBox="0 0 44 44" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="1" y="1" width="42" height="42" rx="4" stroke="#C5A059" stroke-width="1.25" stroke-opacity="0.45"/>
+              <path d="M22 8V34" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+              <path d="M16 34H28" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+              <path d="M11 14H33" stroke="#C5A059" stroke-width="1.75" stroke-linecap="round"/>
+              <circle cx="22" cy="14" r="2" fill="#C5A059"/>
+              <path d="M11 14L7.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M11 14L14.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M6.8 23.5C7.6 26.2 14.4 26.2 15.2 23.5H6.8Z" fill="#C5A059" fill-opacity="0.18" stroke="#C5A059" stroke-width="1.25" stroke-linejoin="round"/>
+              <path d="M33 14L29.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M33 14L36.5 23.5" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M28.8 23.5C29.6 26.2 36.4 26.2 37.2 23.5H28.8Z" fill="#C5A059" fill-opacity="0.18" stroke="#C5A059" stroke-width="1.25" stroke-linejoin="round"/>
+            </svg>
+            <span class="brand-text" dir="ltr">
+              <span class="brand-title">LEGAL SERVICE</span>
+              <span class="brand-subtitle">Abogados y Asesores</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer_desc">
+            Asesoría jurídica especializada en derecho de extranjería y nacionalidad española en Bilbao, Bizkaia.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading" data-i18n="footer_nav_heading">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio" data-i18n="nav_home">Inicio</a></li>
+            <li><a href="#especialidades" data-i18n="nav_specialties">Especialidades</a></li>
+            <li><a href="#ubicacion" data-i18n="nav_contact">Ubicación y Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading" data-i18n="footer_contact_heading">Contacto</h3>
+          <ul class="footer-contact-list">
+            <li>Autonomía Kalea, 40, Abando, 48010 Bilbao, Bizkaia</li>
+            <li><a href="tel:+34653149817" dir="ltr">+34 653 149 817</a></li>
+            <li><a href="mailto:legallexabogados@gmail.com" dir="ltr">legallexabogados@gmail.com</a></li>
+            <li data-i18n="footer_hours_short">L–V: 09:30–14:00 | 16:30–19:30</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Legal Service Abogados y Asesores.
+          <span data-i18n="footer_rights">Todos los derechos reservados.</span>
+        </p>
+
+        <nav class="footer-legal-nav" aria-label="Información legal" data-i18n-aria="footer_legal_aria">
+          <button type="button" class="legal-link-btn" data-open-legal="aviso" data-i18n="legal_aviso_title">Aviso Legal</button>
+          <span class="legal-sep" aria-hidden="true">·</span>
+          <button type="button" class="legal-link-btn" data-open-legal="privacidad" data-i18n="legal_privacidad_title">Política de Privacidad</button>
+          <span class="legal-sep" aria-hidden="true">·</span>
+          <button type="button" class="legal-link-btn" data-open-legal="cookies" data-i18n="legal_cookies_title">Política de Cookies</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Bubble -->
+  <button
+    type="button"
+    class="whatsapp-fab"
+    id="whatsapp-fab"
+    data-open-whatsapp
+    aria-label="Consultar por WhatsApp"
+    data-i18n-aria="fab_aria"
+  >
+    <span class="whatsapp-fab-tooltip" data-i18n="fab_tooltip">¿Le ayudamos? WhatsApp</span>
+    <svg class="whatsapp-fab-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.46-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.91 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+  </button>
+
+  <!-- Modal: WhatsApp Pre-Consultation Form -->
+  <div
+    class="modal-backdrop"
+    id="whatsapp-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="wa-modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow" data-i18n="wa_modal_eyebrow">Consulta previa</p>
+          <h2 class="modal-title" id="wa-modal-title" data-i18n="wa_modal_title">Contactar por WhatsApp</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal="whatsapp-modal"
+          aria-label="Cerrar ventana"
+          data-i18n-aria="modal_close_aria"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-intro" id="wa-modal-intro" data-i18n="wa_modal_intro">
+          Complete estos datos breves para preparar su mensaje y agilizar la valoración inicial con nuestro equipo jurídico.
+        </p>
+
+        <!-- Form View -->
+        <form id="whatsapp-form" class="wa-form" novalidate>
+          <div class="form-group">
+            <label for="wa-name" class="form-label">
+              <span data-i18n="form_name_label">Nombre completo</span>
+              <span class="req-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="wa-name"
+              name="fullName"
+              class="form-control"
+              autocomplete="name"
+              required
+              placeholder="Ej.: María García López"
+              data-i18n-placeholder="form_name_placeholder"
+            >
+            <p class="form-error" id="err-wa-name" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="wa-phone" class="form-label">
+              <span data-i18n="form_phone_label">Teléfono de contacto</span>
+              <span class="req-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="tel"
+              id="wa-phone"
+              name="phone"
+              class="form-control"
+              dir="ltr"
+              autocomplete="tel"
+              required
+              placeholder="+34 600 000 000"
+              data-i18n-placeholder="form_phone_placeholder"
+            >
+            <p class="form-error" id="err-wa-phone" role="alert"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="wa-procedure" class="form-label">
+              <span data-i18n="form_procedure_label">Trámite de interés</span>
+              <span class="req-mark" aria-hidden="true">*</span>
+            </label>
+            <select id="wa-procedure" name="procedure" class="form-control" required>
+              <option value="arraigo_laboral" data-i18n="opt_arraigo_laboral">Arraigo Laboral</option>
+              <option value="arraigo_familiar" data-i18n="opt_arraigo_familiar">Arraigo Familiar</option>
+              <option value="arraigo_social" data-i18n="opt_arraigo_social">Arraigo Social / Formación</option>
+              <option value="nacionalidad" data-i18n="opt_nacionalidad">Nacionalidad Española</option>
+              <option value="renovacion_nie" data-i18n="opt_renovacion_nie">Renovación NIE / TIE</option>
+              <option value="otro" data-i18n="opt_otro">Otro trámite</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="wa-details" class="form-label" data-i18n="form_details_label">
+              Breve explicación del caso
+            </label>
+            <textarea
+              id="wa-details"
+              name="details"
+              rows="3"
+              class="form-control form-textarea"
+              placeholder="Indique brevemente su situación actual o la duda principal..."
+              data-i18n-placeholder="form_details_placeholder"
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label" for="wa-consent">
+              <input type="checkbox" id="wa-consent" name="consent" class="checkbox-input" required>
+              <span class="checkbox-text">
+                <span data-i18n="form_consent_prefix">He leído y acepto la</span>
+                <button type="button" class="inline-legal-btn" data-open-legal="privacidad" data-i18n="form_consent_link">Política de Privacidad</button>
+                <span data-i18n="form_consent_suffix">y consiento el envío de mis datos a través de WhatsApp.</span>
+              </span>
+            </label>
+            <p class="form-error" id="err-wa-consent" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="wa-submit-btn">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.46-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.91 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+            </svg>
+            <span data-i18n="form_submit">Continuar a WhatsApp</span>
+          </button>
+        </form>
+
+        <!-- Ready / Confirmation View -->
+        <div class="wa-success" id="wa-success" hidden>
+          <div class="wa-success-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h3 class="wa-success-title" data-i18n="wa_ready_title">Su consulta está lista</h3>
+          <p class="wa-success-text" data-i18n="wa_ready_text">
+            Hemos preparado el mensaje con sus datos. Si WhatsApp no se abrió automáticamente, utilice el botón inferior.
+          </p>
+          <pre class="wa-preview" id="wa-preview"></pre>
+          <div class="wa-success-actions">
+            <a
+              id="wa-direct-link"
+              href="https://wa.me/34653149817"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-full"
+            >
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.46-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.91 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span data-i18n="wa_open_link_btn">Abrir chat en WhatsApp</span>
+            </a>
+            <button type="button" class="btn btn-outline-dark btn-full" id="wa-edit-btn" data-i18n="wa_edit_btn">
+              Modificar datos
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Legal Documents (LSSI-CE / RGPD Spain) -->
+  <div
+    class="modal-backdrop"
+    id="legal-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="legal-modal-title"
+    hidden
+  >
+    <div class="modal-dialog modal-dialog-wide">
+      <div class="modal-header modal-header-legal">
+        <div>
+          <p class="modal-eyebrow" data-i18n="legal_modal_eyebrow">Información normativa · España / Bizkaia</p>
+          <h2 class="modal-title" id="legal-modal-title" data-i18n="legal_aviso_title">Aviso Legal</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal="legal-modal"
+          aria-label="Cerrar ventana"
+          data-i18n-aria="modal_close_aria"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="legal-tabs" role="tablist" aria-label="Documentos legales" data-i18n-aria="footer_legal_aria">
+        <button type="button" role="tab" class="legal-tab is-active" data-legal-tab="aviso" aria-selected="true" data-i18n="legal_aviso_title">Aviso Legal</button>
+        <button type="button" role="tab" class="legal-tab" data-legal-tab="privacidad" aria-selected="false" data-i18n="legal_privacidad_title">Política de Privacidad</button>
+        <button type="button" role="tab" class="legal-tab" data-legal-tab="cookies" aria-selected="false" data-i18n="legal_cookies_title">Política de Cookies</button>
+      </div>
+
+      <div class="modal-body legal-content" id="legal-content" role="tabpanel"></div>
+
+      <div class="modal-footer-bar">
+        <button type="button" class="btn btn-outline-dark" data-close-modal="legal-modal" data-i18n="legal_close_btn">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script src="app.js" defer></script>
+</body>
+</html>
